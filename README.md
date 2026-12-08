@@ -93,7 +93,7 @@ Supporting-fact scores are weak in every arm and are not claimed.
 `make_report.py` needs only Python 3.9+. Live runs need about 4 GB RAM, 1.1 GB disk for the model and a free Meko account.
 
 ```bash
-git clone https://github.com/whhhh1500/contextcon && cd contextcon
+git clone https://github.com/whhhh1500/contextcon-public && cd contextcon-public
 python3 make_report.py          # re-scores committed logs and prints the tables above (stdlib only)
 ```
 

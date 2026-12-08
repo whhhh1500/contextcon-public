@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "docs" / "demo" / "contextcon_demo.mp4"
 W, H = 1920, 1080
 VOICE = os.environ.get("DEMO_VOICE", "en-US-GuyNeural")
-REPO_URL = "https://github.com/whhhh1500/contextcon"
+REPO_URL = "https://github.com/whhhh1500/contextcon-public"
 FFMPEG_TIMEOUT = 600
 
 BG = (16, 20, 28)
