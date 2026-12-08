@@ -1,0 +1,34 @@
+Loaded 5 examples, running n=5 sample_seed=0 llm_seed=0 out=results/v2/smoke
+Loading local GGUF ...
+Model ready in 7.7s
+Connecting Meko ...
+MCP initialized, protocol= 2025-03-26
+datapack_id 6b6206a1-8c6e-4283-967d-d715668c5fd4
+Arm B: 0 done, 5 to run
+B 1/5 5a7a4f335542990198eaf11e em=1.0 f1=1.00 tok=1221 14.6s meko_err=0
+B 2/5 5ade66e1554299728e26c713 em=1.0 f1=1.00 tok=2713 33.8s meko_err=0
+B 3/5 5a7633ff5542994ccc918712 em=1.0 f1=1.00 tok=2156 27.1s meko_err=0
+B 4/5 5ab865235542992aa3b8c8db em=0.0 f1=0.29 tok=2239 25.2s meko_err=0
+B 5/5 5a74760b55429974ef308c03 em=0.0 f1=0.67 tok=2496 26.4s meko_err=1
+# ContextCon HotpotQA A/B 小规模基准结果
+
+- 数据集：HotpotQA distractor dev，固定 seed=0 抽 0 题（HF `hotpotqa/hotpot_qa` validation parquet）。
+- 模型：本地 CPU `Qwen2.5-1.5B-Instruct-Q4_K_M`，temperature=0。未调用任何付费 LLM API。
+- Arm A：planner / researcher / answerer 每步都能看到全部 10 段 context 和上游全文。
+- Arm B：同一批段落上传到 Meko KB；智能体只看到 knowledgebase_search / memory_search 的 top-k。
+
+| 指标 | Arm A（无 Meko） | Arm B（有 Meko） | 相对变化 |
+|---|---:|---:|---:|
+| EM | 0.0% | 60.0% | +60.0 pp |
+| F1 | 0.0% | 79.0% | +79.0 pp |
+| Supporting-fact EM | 0.0% | 0.0% | +0.0 pp |
+| Supporting-fact F1 | 0.0% | 41.3% | +41.3 pp |
+| 题均 input tokens | 0.0 | 1953.8 |  |
+| 题均 output tokens | 0.0 | 211.2 |  |
+| 题均 total tokens | 0.0 | 2165.0 |  |
+| 题均墙钟（秒） | 0.0 | 25.4 |  |
+
+A 合计 tokens 0，B 合计 10825。
+B 的检索返回未计入 LLM tokens（按 BUILD_BRIEF，检索字符应另行报告）。
+
+Wrote results/summary.json results/v2/smoke/comparison.csv results/comparison.md

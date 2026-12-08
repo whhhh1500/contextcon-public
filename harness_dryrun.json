@@ -1,0 +1,63 @@
+{
+  "note": "synthetic fixture only; not a contest score; no LLM or Meko run",
+  "n_loaded": 2,
+  "n_sampled": 2,
+  "gold_self_check": {
+    "n": 2,
+    "em": 1.0,
+    "f1": 1.0,
+    "sp_em": 1.0,
+    "sp_f1": 1.0,
+    "missing": []
+  },
+  "empty_pred": {
+    "n": 2,
+    "em": 0.0,
+    "f1": 0.0,
+    "sp_em": 0.0,
+    "sp_f1": 0.0,
+    "missing": []
+  },
+  "baseline_a_char_counts": [
+    {
+      "id": "fixture-001",
+      "chars": {
+        "per_agent": [
+          {
+            "agent": "planner",
+            "input_chars": 1248
+          },
+          {
+            "agent": "researcher",
+            "input_chars": 1297
+          },
+          {
+            "agent": "answerer",
+            "input_chars": 1327
+          }
+        ],
+        "input_chars_total": 3872
+      }
+    },
+    {
+      "id": "fixture-002",
+      "chars": {
+        "per_agent": [
+          {
+            "agent": "planner",
+            "input_chars": 912
+          },
+          {
+            "agent": "researcher",
+            "input_chars": 961
+          },
+          {
+            "agent": "answerer",
+            "input_chars": 991
+          }
+        ],
+        "input_chars_total": 2864
+      }
+    }
+  ]
+}

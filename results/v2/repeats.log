@@ -1,0 +1,22 @@
+wrapper start 2026-11-14 00:27:42 waiting for pid 1175668
+pid 1175668 exited 2026-11-14 01:06:13
+seed0 ok 2026-11-14 01:06:13
+START seed 1 2026-11-14 01:06:13
+END seed 1 exit:0 2026-11-14 01:45:58
+START seed 2 2026-11-14 01:45:58
+END seed 2 exit:0 2026-11-14 03:12:10
+# ContextCon v2：改进 B 臂 + 3 次重复 95% CI
+
+同一套 50 题（sample seed=0）。A 臂 temperature=0，沿用 v1 一次结果。B 臂改进后用 llama.cpp seed 0/1/2 各跑一遍。区间为 Student-t 95%（df=2）。费用 $0。
+
+| 指标 | A（固定） | B 三次均值 [95% CI] |
+|---|---:|---:|
+| EM | 42.0% | 32.7% [29.8, 35.5] |
+| F1 | 51.7% | 43.7% [42.0, 45.4] |
+| SP-F1 | 10.1% | 24.1% [22.7, 25.5] |
+| 题均 total tokens | 5298.9 | 2236.600 [2162.593, 2310.607] |
+| token 节省比例 | — | 57.8% [56.4, 59.2] |
+| F1 差值 (B-A) | — | -7.9% [-9.6, -6.2] |
+
+Wrote results/v2/repeats_ci.json results/v2/repeats_ci.md
+ALL_DONE 2026-11-14 03:12:10

@@ -1,0 +1,79 @@
+Loaded 50 examples, running n=50 sample_seed=0 llm_seed=2 out=results/v2/seed2
+Loading local GGUF ...
+Model ready in 3.2s
+Connecting Meko ...
+MCP initialized, protocol= 2025-03-26
+datapack_id 6b6206a1-8c6e-4283-967d-d715668c5fd4
+Arm B: 0 done, 50 to run
+B 1/50 5a7633ff5542994ccc918712 em=1.0 f1=1.00 tok=2297 28.7s meko_err=0
+B 2/50 5ade66e1554299728e26c713 em=1.0 f1=1.00 tok=2713 36.8s meko_err=0
+B 3/50 5a7a4f335542990198eaf11e em=1.0 f1=1.00 tok=1221 20.1s meko_err=0
+B 4/50 5a74760b55429974ef308c03 em=0.0 f1=0.67 tok=2775 43.8s meko_err=0
+B 5/50 5ab865235542992aa3b8c8db em=0.0 f1=0.00 tok=1700 21.7s meko_err=0
+B 6/50 5a735e9155429901807db00d em=1.0 f1=1.00 tok=3067 31.1s meko_err=0
+B 7/50 5a8fab8c5542995b4424208a em=1.0 f1=1.00 tok=2736 21.4s meko_err=0
+B 8/50 5a8f0986554299458435d535 em=0.0 f1=0.00 tok=1317 20.1s meko_err=0
+B 9/50 5ae3f1bb5542995ad6573cbe em=0.0 f1=0.00 tok=1051 17.8s meko_err=0
+B 10/50 5ae1e11c554299234fd04335 em=0.0 f1=0.50 tok=1835 19.9s meko_err=0
+B 11/50 5ac2509755429951e9e68543 em=0.0 f1=0.00 tok=2568 26.2s meko_err=0
+B 12/50 5ab576dc5542997d4ad1f13d em=1.0 f1=1.00 tok=2299 32.2s meko_err=0
+B 13/50 5ae1faf15542997f29b3c1e3 em=1.0 f1=1.00 tok=1663 854.4s meko_err=0
+B 14/50 5ae4a2e25542996836b02cee em=0.0 f1=0.00 tok=2541 26.1s meko_err=0
+B 15/50 5ae3dc205542992f92d823a1 em=0.0 f1=0.00 tok=1054 26.3s meko_err=0
+B 16/50 5ae361d15542990afbd1e126 em=0.0 f1=0.00 tok=2313 32.1s meko_err=0
+B 17/50 5ac0a18a5542992a796ded41 em=0.0 f1=0.00 tok=1084 18.5s meko_err=0
+B 18/50 5ac51a055542994611c8b390 em=0.0 f1=0.00 tok=2065 33.8s meko_err=3
+B 19/50 5a760dcd5542994ccc9186a1 em=1.0 f1=1.00 tok=1773 20.6s meko_err=0
+B 20/50 5a7c6c9d554299683c1c6302 em=0.0 f1=0.00 tok=2487 22.9s meko_err=0
+B 21/50 5ae707a25542991bbc9761a7 em=1.0 f1=1.00 tok=2958 37.0s meko_err=0
+B 22/50 5ab29956554299194fa9342d em=0.0 f1=0.00 tok=3177 55.2s meko_err=0
+B 23/50 5ab5ac345542992aa134a37f em=0.0 f1=0.56 tok=2445 27.6s meko_err=0
+B 24/50 5a808f96554299485f598655 em=0.0 f1=0.21 tok=1397 20.5s meko_err=0
+B 25/50 5a7ea14655429930675135ab em=0.0 f1=0.00 tok=3289 556.2s meko_err=0
+B 26/50 5a803d695542996402f6a494 em=0.0 f1=0.42 tok=1225 26.9s meko_err=0
+B 27/50 5a8367c1554299334474600e em=0.0 f1=0.00 tok=3279 29.1s meko_err=0
+B 28/50 5a80ad19554299485f5986a8 em=0.0 f1=0.00 tok=2292 24.6s meko_err=0
+B 29/50 5a7d93945542990b8f5039b8 em=1.0 f1=1.00 tok=3194 30.9s meko_err=0
+B 30/50 5ac2c22e5542990b17b15485 em=0.0 f1=0.00 tok=1153 22.4s meko_err=0
+B 31/50 5ab4da5b55429942dd415f96 em=0.0 f1=0.07 tok=3255 70.8s meko_err=0
+B 32/50 5ae629215542995703ce8b34 em=0.0 f1=0.50 tok=1792 319.9s meko_err=0
+B 33/50 5ac3d667554299076e296ca5 em=0.0 f1=0.00 tok=2650 24.3s meko_err=0
+B 34/50 5adbd1d25542994650320bf6 em=0.0 f1=0.00 tok=1038 18.2s meko_err=0
+B 35/50 5abb2a5f5542996cc5e49fca em=0.0 f1=0.00 tok=1972 21.4s meko_err=0
+B 36/50 5abd455c55429924427fcf5a em=0.0 f1=0.00 tok=1463 24.1s meko_err=0
+B 37/50 5abcf70b55429959677d6b7e em=1.0 f1=1.00 tok=2766 33.1s meko_err=0
+B 38/50 5ae356045542990afbd1e10d em=0.0 f1=0.27 tok=3193 58.6s meko_err=0
+B 39/50 5a86ed6155429960ec39b6d9 em=0.0 f1=0.00 tok=2433 24.7s meko_err=0
+B 40/50 5a8cfa2e554299585d9e378b em=0.0 f1=0.00 tok=2209 20.4s meko_err=0
+B 41/50 5abe67ae5542991f6610616b em=1.0 f1=1.00 tok=2766 27.9s meko_err=0
+B 42/50 5ab66b63554299110f219a0a em=0.0 f1=0.67 tok=3597 41.9s meko_err=0
+B 43/50 5a861c0d5542994775f606f7 em=1.0 f1=1.00 tok=2048 26.3s meko_err=0
+B 44/50 5a81418455429903bc27b95f em=1.0 f1=1.00 tok=1574 37.9s meko_err=0
+B 45/50 5a7982435542994bb945701f em=0.0 f1=0.67 tok=1540 22.0s meko_err=0
+B 46/50 5ae72c7d5542991e8301cb91 em=0.0 f1=0.40 tok=1089 26.9s meko_err=0
+B 47/50 5ab680d15542995eadef0011 em=1.0 f1=1.00 tok=2065 2003.0s meko_err=1
+B 48/50 5ade99ad554299728e26c75d em=1.0 f1=1.00 tok=3585 82.9s meko_err=0
+B 49/50 5a8b56d655429949d91db557 em=0.0 f1=0.67 tok=1951 26.9s meko_err=0
+B 50/50 5a7415cf55429979e28828a6 em=0.0 f1=0.00 tok=4562 69.9s meko_err=0
+# ContextCon HotpotQA A/B 小规模基准结果
+
+- 数据集：HotpotQA distractor dev，固定 seed=0 抽 50 题（HF `hotpotqa/hotpot_qa` validation parquet）。
+- 模型：本地 CPU `Qwen2.5-1.5B-Instruct-Q4_K_M`，temperature=0。未调用任何付费 LLM API。
+- Arm A：planner / researcher / answerer 每步都能看到全部 10 段 context 和上游全文。
+- Arm B：同一批段落上传到 Meko KB；智能体只看到 knowledgebase_search / memory_search 的 top-k。
+
+| 指标 | Arm A（无 Meko） | Arm B（有 Meko） | 相对变化 |
+|---|---:|---:|---:|
+| EM | 42.0% | 32.0% | -10.0 pp |
+| F1 | 51.7% | 43.2% | -8.5 pp |
+| Supporting-fact EM | 0.0% | 4.0% | +4.0 pp |
+| Supporting-fact F1 | 10.1% | 24.4% | +14.4 pp |
+| 题均 input tokens | 5071.8 | 2018.7 | -60.2% |
+| 题均 output tokens | 227.1 | 231.6 | +2.0% |
+| 题均 total tokens | 5298.9 | 2250.3 | -57.5% |
+| 题均墙钟（秒） | 45.9 | 103.3 | +125.0% |
+
+A 合计 tokens 264947，B 合计 112516。
+B 的检索返回未计入 LLM tokens（按 BUILD_BRIEF，检索字符应另行报告）。
+
+Wrote results/v2/seed2/summary.json results/v2/seed2/comparison.csv results/v2/seed2/comparison.md

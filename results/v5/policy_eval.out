@@ -1,0 +1,17 @@
+questions with all arms: 50 / 50
+A 3-agent full ctx                         EM  52.0 F1  62.1 tok  5306.7 save   0.0%
+B Meko only                                EM  44.0 F1  52.9 tok  2041.9 save  61.5% fb 0%
+v4 B' (all 5 signals)                      EM  52.0 F1  60.9 tok  2701.9 save  49.1% fb 42%
+direct full ctx, 1 call (no Meko)          EM  56.0 F1  62.5 tok  1746.2 save  67.1%
+best rule on all 50 (optimistic)           EM  52.0 F1  61.3 tok  2671.9 save  49.7% fb 40%
+  rule: ('thin_evidence', 'two_entity_q', 'ans_not_in_ev')
+LOOCV-selected rule (honest)               EM  48.0 F1  56.3 tok  2614.4 save  50.7% fb 36%
+  chosen: {'thin_evidence+two_entity_q+ans_not_in_ev': 46, 'thin_evidence+ans_in_question': 1, 'thin_evidence+ans_not_in_ev': 1, 'thin_evidence+two_entity_q+ans_in_question': 1, 'thin_evidence+two_entity_q': 1}
+thin_evidence+two_entity_q+ans_not_in_ev   EM  52.0 F1  61.3 tok  2671.9 save  49.7% fb 40%
+thin_evidence+two_entity_q+ans_not_in_ev+e EM  52.0 F1  61.3 tok  2671.9 save  49.7% fb 40%
+thin_evidence+two_entity_q+ans_in_question EM  52.0 F1  60.9 tok  2664.0 save  49.8% fb 40%
+thin_evidence+two_entity_q+ans_not_in_ev+a EM  52.0 F1  60.9 tok  2701.9 save  49.1% fb 42%
+thin_evidence+two_entity_q+empty_answer+an EM  52.0 F1  60.9 tok  2664.0 save  49.8% fb 40%
+thin_evidence+two_entity_q+ans_not_in_ev+e EM  52.0 F1  60.9 tok  2701.9 save  49.1% fb 42%
+thin_evidence+two_entity_q                 EM  52.0 F1  60.7 tok  2609.3 save  50.8% fb 36%
+thin_evidence+two_entity_q+empty_answer    EM  52.0 F1  60.7 tok  2609.3 save  50.8% fb 36%

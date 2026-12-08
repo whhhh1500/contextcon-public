@@ -1,0 +1,5 @@
+5a74760b gold= Gaspare Luigi Pacifico Spontini pred= Wolfgang Amadeus Mozart {'em': 0.0, 'f1': 0.0, 'sp_em': 0.0, 'sp_f1': 0.5} tok 2118 hop ['Neue Mozart-Ausgabe', 'Amadeus (film)']
+5a8f0986 gold= Laban Movement Analysis pred= Laban Movement Analysis {'em': 1.0, 'f1': 1.0, 'sp_em': 0.0, 'sp_f1': 0.0} tok 2484 hop ['Rudolf von Laban']
+5ae3f1bb gold= Achimenes pred= Achimenes {'em': 1.0, 'f1': 1.0, 'sp_em': 0.0, 'sp_f1': 0.6666666666666666} tok 1207 hop []
+5ac25097 gold= British pred= British {'em': 1.0, 'f1': 1.0, 'sp_em': 0.0, 'sp_f1': 0.0} tok 2024 hop ['George Russell (racing driver)']
+5ae4a2e2 gold= 1860 pred= 1860 {'em': 1.0, 'f1': 1.0, 'sp_em': 0.0, 'sp_f1': 0.0} tok 2373 hop []

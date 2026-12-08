@@ -1,0 +1,6 @@
+id,type,gold,a_answer,a_em,a_f1,a_sp_f1,a_tokens,a_wall_s,b_answer,b_em,b_f1,b_sp_f1,b_tokens,b_wall_s
+5a7a4f335542990198eaf11e,comparison,Belle and Sebastian,,,,,,,Belle and Sebastian,1.0,1.0,0.0,1221,14.599
+5ade66e1554299728e26c713,bridge,1970s and 1980s,,,,,,,1970s and 1980s,1.0,1.0,0.5,2713,33.793
+5a7633ff5542994ccc918712,bridge,1932,,,,,,,1932,1.0,1.0,0.5,2156,27.131
+5ab865235542992aa3b8c8db,bridge,500 metres,,,,,,,4 × 400 metres relay,0.0,0.28571428571428575,0.4,2239,25.211
+5a74760b55429974ef308c03,comparison,Gaspare Luigi Pacifico Spontini,,,,,,,Gaspare Spontini,0.0,0.6666666666666666,0.6666666666666666,2496,26.371

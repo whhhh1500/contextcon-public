@@ -1,0 +1,42 @@
+v4 start 2026-11-17 11:12:09 signals=thin_evidence,two_entity_q,ans_not_in_ev,empty_answer,ans_in_question thin=5 mode=direct
+START BP seed 0 attempt 1 2026-11-17 11:12:09
+RESTART (threads=4) 2026-11-17 11:24:03
+v4 start 2026-11-17 11:24:03 signals=thin_evidence,two_entity_q,ans_not_in_ev,empty_answer,ans_in_question thin=5 mode=direct
+START BP seed 0 attempt 1 2026-11-17 11:24:03
+END BP seed 0 exit:0 2026-11-17 12:04:29
+START BP seed 1 attempt 1 2026-11-17 12:04:29
+END BP seed 1 exit:0 2026-11-17 12:29:36
+START BP seed 2 attempt 1 2026-11-17 12:29:36
+END BP seed 2 exit:0 2026-11-17 13:31:23
+# ContextCon v4：A/B 各 3 次重复（llama.cpp seed 0/1/2）95% CI
+
+同一套 50 题（sample seed=0）。A、B 两臂都用 seed 0/1/2 各跑一遍，差值按 seed 配对。区间为 Student-t 95%（df=2）。费用 $0。
+
+| 指标 | A 三次均值 [95% CI] | B' 三次均值 [95% CI] |
+|---|---:|---:|
+| EM | 52.0% [52.0, 52.0] | 52.0% [52.0, 52.0] |
+| F1 | 62.1% [62.1, 62.1] | 60.9% [60.9, 60.9] |
+| SP-F1 | 17.1% [17.1, 17.1] | 29.2% [29.2, 29.2] |
+| 题均 total tokens | 5306.660 [5306.660, 5306.660] | 2702.713 [2702.125, 2703.302] |
+| token 节省比例 | — | 49.1% [49.1, 49.1] |
+| F1 差值 (B'-A) | — | -1.2% [-1.2, -1.2] |
+| EM 差值 (B'-A) | — | 0.0% [0.0, 0.0] |
+| 回退比例 | — | 42.0% [42.0, 42.0] |
+
+Wrote results/v4/repeats_ci.json results/v4/repeats_ci.md
+# ContextCon v4-bstage：A/B 各 3 次重复（llama.cpp seed 0/1/2）95% CI
+
+同一套 50 题（sample seed=0）。A、B 两臂都用 seed 0/1/2 各跑一遍，差值按 seed 配对。区间为 Student-t 95%（df=2）。费用 $0。
+
+| 指标 | A 三次均值 [95% CI] | B(v4 stage) 三次均值 [95% CI] |
+|---|---:|---:|
+| EM | 52.0% [52.0, 52.0] | 44.0% [44.0, 44.0] |
+| F1 | 62.1% [62.1, 62.1] | 52.9% [52.9, 52.9] |
+| SP-F1 | 17.1% [17.1, 17.1] | 23.7% [23.7, 23.7] |
+| 题均 total tokens | 5306.660 [5306.660, 5306.660] | 2042.133 [2041.545, 2042.722] |
+| token 节省比例 | — | 61.5% [61.5, 61.5] |
+| F1 差值 (B(v4 stage)-A) | — | -9.2% [-9.2, -9.2] |
+| EM 差值 (B(v4 stage)-A) | — | -8.0% [-8.0, -8.0] |
+
+Wrote results/v4/bstage_ci.json results/v4/bstage_ci.md
+ALL_DONE 2026-11-17 13:31:23

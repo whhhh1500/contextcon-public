@@ -1,0 +1,51 @@
+{
+  "n": 5,
+  "seed": 0,
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "cost_usd": 0,
+  "arm_a": {
+    "n": 0,
+    "em": 0.0,
+    "f1": 0.0,
+    "sp_em": 0.0,
+    "sp_f1": 0.0,
+    "missing": [
+      "5a7a4f335542990198eaf11e",
+      "5ade66e1554299728e26c713",
+      "5a7633ff5542994ccc918712",
+      "5ab865235542992aa3b8c8db",
+      "5a74760b55429974ef308c03"
+    ],
+    "arm": "A",
+    "n_ran": 0,
+    "input_tokens_sum": 0,
+    "output_tokens_sum": 0,
+    "total_tokens_sum": 0,
+    "input_tokens_mean": 0.0,
+    "output_tokens_mean": 0.0,
+    "total_tokens_mean": 0.0,
+    "wall_s_sum": 0.0,
+    "wall_s_mean": 0.0
+  },
+  "arm_b": {
+    "n": 5,
+    "em": 0.6,
+    "f1": 0.7904761904761904,
+    "sp_em": 0.0,
+    "sp_f1": 0.4133333333333333,
+    "missing": [],
+    "arm": "B",
+    "n_ran": 5,
+    "input_tokens_sum": 9769,
+    "output_tokens_sum": 1056,
+    "total_tokens_sum": 10825,
+    "input_tokens_mean": 1953.8,
+    "output_tokens_mean": 211.2,
+    "total_tokens_mean": 2165.0,
+    "wall_s_sum": 127.10459637641907,
+    "wall_s_mean": 25.420919275283815
+  },
+  "note": "local CPU model; not a contest submission; LLM usage from llama.cpp token counts",
+  "llm_seed": 0,
+  "outdir": "results/v2/smoke"
+}

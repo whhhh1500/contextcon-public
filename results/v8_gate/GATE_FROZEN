@@ -1,0 +1,5 @@
+{"frozen_at": "2026-11-29 04:4x UTC+8, before any holdout logprob run",
+ "rule": "fallback to D iff ans_minp < 0.6",
+ "ans_minp": "min over answer-value tokens of exp(token logprob) in C's JSON output; empty/missing answer span -> 0.0 (falls back)",
+ "selected_on": "v5 50 questions only (design.py / design.json): F1 66.2, EM 58.0, tok 1268, fallback 36%; LOO F1 62.2",
+ "holdout_plan": "v7 30 questions; C answer re-run locally with logprobs (same prompt/evidence, greedy); D reused from v6; one evaluation"}

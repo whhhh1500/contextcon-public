@@ -1,0 +1,43 @@
+{
+  "n": 50,
+  "seed": 0,
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "cost_usd": 0,
+  "arm_a": {
+    "n": 50,
+    "em": 0.42,
+    "f1": 0.5167301587301587,
+    "sp_em": 0.0,
+    "sp_f1": 0.10066666666666667,
+    "missing": [],
+    "arm": "A",
+    "n_ran": 50,
+    "input_tokens_sum": 253590,
+    "output_tokens_sum": 11357,
+    "total_tokens_sum": 264947,
+    "input_tokens_mean": 5071.8,
+    "output_tokens_mean": 227.14,
+    "total_tokens_mean": 5298.94,
+    "wall_s_sum": 2295.563146352768,
+    "wall_s_mean": 45.91126292705536
+  },
+  "arm_b": {
+    "n": 50,
+    "em": 0.4,
+    "f1": 0.4942422723475354,
+    "sp_em": 0.0,
+    "sp_f1": 0.02,
+    "missing": [],
+    "arm": "B",
+    "n_ran": 50,
+    "input_tokens_sum": 128525,
+    "output_tokens_sum": 16454,
+    "total_tokens_sum": 144979,
+    "input_tokens_mean": 2570.5,
+    "output_tokens_mean": 329.08,
+    "total_tokens_mean": 2899.58,
+    "wall_s_sum": 1942.2582008838654,
+    "wall_s_mean": 38.845164017677305
+  },
+  "note": "local CPU model; not a contest submission; LLM usage from llama.cpp token counts"
+}

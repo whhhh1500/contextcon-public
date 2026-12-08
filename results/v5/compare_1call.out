@@ -1,0 +1,6 @@
+n=50  | arm                               |  EM  |  F1  | tok/q | vs A | vs D(1-call full) | fallback
+| A_3agent_full                     | 52.0 | 62.1 |   5307 |   0.0% | -203.9% | 0%
+| v4_Bprime_3agent_meko             | 52.0 | 60.9 |   2702 |  49.1% |  -54.8% | 42%
+| D_1call_full                      | 56.0 | 62.5 |   1746 |  67.1% |    0.0% | 0%
+| C_1call_meko                      | 52.0 | 62.1 |    668 |  87.4% |   61.8% | 0%
+| Cprime_1call_meko_fallback        | 54.0 | 64.4 |   1290 |  75.7% |   26.1% | 40%

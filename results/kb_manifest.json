@@ -1,0 +1,25 @@
+{
+  "datapack_id": "6b6206a1-8c6e-4283-967d-d715668c5fd4",
+  "n": 50,
+  "filename": "hotpot_sample50.md",
+  "bytes": 289732,
+  "status": {
+    "index_name": "datapacks.knowledge_bases",
+    "source_uri": "s3://meko-kb-uploads-launch-1/99ad64e1-6814-4c91-9ccb-8e703262bcc7/6b6206a1-8c6e-4283-967d-d715668c5fd4/",
+    "document_name": "99ad64e1-6814-4c91-9ccb-8e703262bcc7/6b6206a1-8c6e-4283-967d-d715668c5fd4/3c7f3bfbb89d5061dce6888946a8e063e10f0f606bb226b5d20dc51077ff4118/hotpot_sample50.md",
+    "document_status": "COMPLETED",
+    "chunks_processed": 495,
+    "document": {
+      "chunks_processed": 495,
+      "uploaded_at": "2026-11-13T14:40:01Z",
+      "size_bytes": 289732,
+      "status": "COMPLETED"
+    },
+    "document_key": "99ad64e1-6814-4c91-9ccb-8e703262bcc7/6b6206a1-8c6e-4283-967d-d715668c5fd4/3c7f3bfbb89d5061dce6888946a8e063e10f0f606bb226b5d20dc51077ff4118/hotpot_sample50.md",
+    "filename": "hotpot_sample50.md",
+    "state": "completed",
+    "message": "The file is indexed and searchable."
+  },
+  "state": "completed",
+  "note": "reuploaded without question text so retrieval targets paragraphs"
+}

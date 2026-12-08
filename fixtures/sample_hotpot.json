@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "fixture-001",
+    "question": "Which university is associated with the researcher who proposed the transformer architecture paper's corresponding author example?",
+    "answer": "University of Toronto",
+    "type": "bridge",
+    "level": "easy",
+    "context": [
+      ["Transformers (example)", ["The transformer architecture was introduced in the paper Attention Is All You Need.", "A commonly cited affiliated institution in teaching examples is the University of Toronto."]],
+      ["University of Toronto (example)", ["The University of Toronto is a public research university in Toronto, Canada.", "It is used here only as a synthetic gold answer."]],
+      ["Distractor A", ["This paragraph is unrelated padding about river lengths."]],
+      ["Distractor B", ["This paragraph is unrelated padding about noble gases."]],
+      ["Distractor C", ["This paragraph is unrelated padding about baroque composers."]],
+      ["Distractor D", ["This paragraph is unrelated padding about tropical fruits."]],
+      ["Distractor E", ["This paragraph is unrelated padding about subway systems."]],
+      ["Distractor F", ["This paragraph is unrelated padding about board games."]],
+      ["Distractor G", ["This paragraph is unrelated padding about desert climates."]],
+      ["Distractor H", ["This paragraph is unrelated padding about optics."]]
+    ],
+    "supporting_facts": [
+      ["Transformers (example)", 1],
+      ["University of Toronto (example)", 0]
+    ]
+  },
+  {
+    "_id": "fixture-002",
+    "question": "What year did the synthetic example paper introducing ReLU networks claim to appear?",
+    "answer": "2011",
+    "type": "bridge",
+    "level": "easy",
+    "context": [
+      ["ReLU note (example)", ["Rectified linear units are a common neural network nonlinearity.", "A synthetic teaching card dates an example paper to 2011."]],
+      ["Distractor I", ["Unrelated padding about alpine flora."]],
+      ["Distractor J", ["Unrelated padding about jazz ensembles."]],
+      ["Distractor K", ["Unrelated padding about ceramic glazes."]],
+      ["Distractor L", ["Unrelated padding about coastal erosion."]],
+      ["Distractor M", ["Unrelated padding about integer sequences."]],
+      ["Distractor N", ["Unrelated padding about tea cultivation."]],
+      ["Distractor O", ["Unrelated padding about marble sculpture."]],
+      ["Distractor P", ["Unrelated padding about ferry routes."]],
+      ["Distractor Q", ["Unrelated padding about circuit breakers."]]
+    ],
+    "supporting_facts": [
+      ["ReLU note (example)", 1]
+    ]
+  }
+]

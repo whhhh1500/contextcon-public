@@ -1,0 +1,58 @@
+1 5ae819ac55429952e35eaa16 calls 3 sent 9 C 0.86 D 0.0 fb [] 28s
+2 5ab809bb5542990e739ec7f9 calls 3 sent 11 C 0.0 D 0.0 fb [] 8s
+3 5ae0cf8355429945ae959464 calls 3 sent 17 C 0.0 D 0.0 fb ['two_entity_q'] 6s
+4 5abc25b6554299700f9d77f9 calls 3 sent 19 C 0.0 D 0.0 fb ['two_entity_q', 'ans_in_question'] 18s
+5 5ab4f7fc5542991779162d43 calls 2 sent 14 C 0.67 D 0.67 fb [] 7s
+6 5abe87cb5542993f32c2a156 calls 3 sent 6 C 0.0 D 0.0 fb [] 7s
+7 5abc8620554299700f9d78e2 calls 3 sent 7 C 1.0 D 1.0 fb ['two_entity_q'] 5s
+8 5a8b4d5e5542995d1e6f135c calls 2 sent 14 C 0.0 D 0.0 fb [] 7s
+9 5adc6ded55429947ff17395d calls 2 sent 11 C 0.0 D 0.0 fb [] 5s
+10 5a76fda05542994aec3b71b0 calls 2 sent 6 C 0.0 D 0.0 fb ['two_entity_q', 'ans_not_in_ev'] 4s
+11 5ab283d9554299449642c8d8 calls 3 sent 6 C 0.57 D 0.57 fb [] 5s
+12 5a8ba0855542995d1e6f1427 calls 3 sent 8 C 0.0 D 1.0 fb [] 6s
+13 5ae617285542996de7b71b4c calls 3 sent 7 C 0.5 D 0.5 fb [] 7s
+14 5ae3ac665542994393b9e73f calls 1 sent 24 C 0.0 D 0.0 fb ['two_entity_q'] 5s
+Traceback (most recent call last):
+  File "results/v7_ctxsearch/run_ctxsearch.py", line 125, in <module>
+    if __name__ == '__main__': main()
+                               ~~~~^^
+  File "results/v7_ctxsearch/run_ctxsearch.py", line 102, in main
+    ev, sent_n, calls, log = retrieve(ex, meko, dp, uuid.uuid4().hex)
+                             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "results/v7_ctxsearch/run_ctxsearch.py", line 68, in retrieve
+    r1 = cs(q); last = r1
+  File "results/v7_ctxsearch/run_ctxsearch.py", line 63, in cs
+    r = meko.call_tool('context_search', {'datapack_id': dp, 'query': query, 'conversation_id': conv,
+                       'agent_id': 'planner', 'limit': 8, 'force_source': 'knowledge_base'})
+  File "meko_client.py", line 297, in call_tool
+    res = self._call_tool_raw(name, arguments, retries)
+  File "meko_client.py", line 311, in _call_tool_raw
+    result = self.mcp_raw(
+        {
+    ...<4 lines>...
+        }
+    )
+  File "meko_client.py", line 274, in mcp_raw
+    return self._parse_rpc(r)
+           ~~~~~~~~~~~~~~~^^^
+  File "meko_client.py", line 236, in _parse_rpc
+    raise RuntimeError(f"MCP SSE JSON truncated: {last_err}")
+RuntimeError: MCP SSE JSON truncated: Unterminated string starting at: line 1 column 110 (char 109)
+--- resume after SSE UTF-8 fix Sun Nov 29 03:32:36 +08 2026
+15 5a89cde555429946c8d6e9c4 calls 3 sent 18 C 1.0 D 1.0 fb [] 12s
+16 5abd2eab5542992ac4f38210 calls 2 sent 8 C 0.0 D 1.0 fb [] 5s
+17 5abb2f245542996cc5e49fd2 calls 3 sent 4 C 0.0 D 0.0 fb ['thin_evidence'] 6s
+18 5ae153915542990adbacf752 calls 2 sent 9 C 0.0 D 0.0 fb ['ans_in_question'] 6s
+19 5abe19895542991f661060c2 calls 1 sent 9 C 1.0 D 1.0 fb ['two_entity_q'] 4s
+20 5ab78edc5542995dae37e95c calls 2 sent 3 C 0.67 D 0.67 fb ['thin_evidence', 'ans_not_in_ev'] 4s
+21 5add56a85542992200553abe calls 3 sent 6 C 1.0 D 1.0 fb ['two_entity_q', 'ans_in_question'] 6s
+22 5a8bb90f5542996e8ac88a02 calls 3 sent 0 C 0.0 D 0.5 fb ['thin_evidence', 'ans_not_in_ev'] 5s
+23 5abc5603554299700f9d7875 calls 3 sent 7 C 1.0 D 1.0 fb [] 6s
+24 5ac52f8e5542996feb3fea14 calls 3 sent 23 C 0.0 D 0.0 fb [] 10s
+25 5ae10a5b55429920d52342a0 calls 3 sent 11 C 0.0 D 1.0 fb ['ans_in_question'] 13s
+26 5ae0fd9655429920d5234264 calls 1 sent 18 C 1.0 D 0.0 fb ['ans_in_question'] 7s
+27 5a7e23655542997cc2c47528 calls 3 sent 7 C 1.0 D 1.0 fb [] 7s
+28 5adfdef9554299025d62a36b calls 2 sent 4 C 0.0 D 0.67 fb ['thin_evidence', 'ans_in_question'] 5s
+29 5abe3dc65542993f32c2a0c4 calls 2 sent 18 C 0.0 D 0.0 fb [] 8s
+30 5ab51dae5542991779162d82 calls 2 sent 4 C 1.0 D 1.0 fb ['thin_evidence', 'two_entity_q'] 5s
+DONE 30

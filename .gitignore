@@ -1,0 +1,14 @@
+.venv/
+.meko.env
+models/
+data/*.parquet
+data/hotpot_dev_distractor_v1.json
+__pycache__/
+*.pyc
+page_*.html
+.env
+*.env
+meko_quota_errors.log
+NOTES.md
+BUILD_BRIEF.md
+THEMES.txt

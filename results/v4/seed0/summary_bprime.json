@@ -1,0 +1,19 @@
+{
+  "n": 50,
+  "em": 0.52,
+  "f1": 0.6092581453634085,
+  "sp_em": 0.0,
+  "sp_f1": 0.292,
+  "missing": [],
+  "arm": "Bprime",
+  "n_ran": 50,
+  "input_tokens_sum": 122605,
+  "output_tokens_sum": 12517,
+  "total_tokens_sum": 135122,
+  "input_tokens_mean": 2452.1,
+  "output_tokens_mean": 250.34,
+  "total_tokens_mean": 2702.44,
+  "wall_s_sum": 2831.0676803588867,
+  "wall_s_mean": 56.62135360717773,
+  "fallback_rate": 0.42
+}

@@ -1,0 +1,51 @@
+id,type,gold,a_answer,a_em,a_f1,a_sp_f1,a_tokens,a_wall_s,b_answer,b_em,b_f1,b_sp_f1,b_tokens,b_wall_s
+5a7633ff5542994ccc918712,bridge,1932,1932,1.0,1.0,0.0,4389,30.389,1932,1.0,1.0,0.5,1885,23.931
+5ade66e1554299728e26c713,bridge,1970s and 1980s,1970s and 1980s,1.0,1.0,0.8,9256,55.406,1970s and 1980s,1.0,1.0,0.5,2528,28.851
+5a7a4f335542990198eaf11e,comparison,Belle and Sebastian,Belle and Sebastian,1.0,1.0,0.0,6258,32.412,Belle and Sebastian,1.0,1.0,0.0,1224,13.433
+5a74760b55429974ef308c03,comparison,Gaspare Luigi Pacifico Spontini,Wolfgang Amadeus Mozart,0.0,0.0,0.0,4426,31.222,Gaspare Spontini,0.0,0.6666666666666666,0.6666666666666666,2183,22.367
+5ab865235542992aa3b8c8db,bridge,500 metres,4 × 100 metres relay,0.0,0.28571428571428575,0.0,4051,29.053,4 × 400 metres relay,0.0,0.28571428571428575,0.0,2195,25.79
+5a735e9155429901807db00d,comparison,Spain,Spain,1.0,1.0,0.0,5927,46.843,Spain,1.0,1.0,0.0,3182,52.425
+5a8fab8c5542995b4424208a,bridge,Richard Strauss,Richard Strauss,1.0,1.0,0.5,4725,28.384,Richard Strauss,1.0,1.0,0.0,2589,245.666
+5a8f0986554299458435d535,bridge,Laban Movement Analysis,Rudolf von Laban,0.0,0.3333333333333333,0.0,5583,2277.073,modern dance analysis,0.0,0.3333333333333333,0.0,1682,16.965
+5ae3f1bb5542995ad6573cbe,comparison,Achimenes,Achimenes,1.0,1.0,0.6666666666666666,4383,55.328,orchids,0.0,0.0,0.5,1054,17.612
+5ae1e11c554299234fd04335,comparison,a prefecture-level city,prefecture-level city,1.0,1.0,0.5,2810,34.377,prefecture-level city,1.0,1.0,0.3333333333333333,1823,22.182
+5ac2509755429951e9e68543,bridge,British,British,1.0,1.0,0.5,3667,31.899,British,1.0,1.0,0.0,2047,20.542
+5ab576dc5542997d4ad1f13d,bridge,Carnatic music,Carnatic music,1.0,1.0,0.0,4945,33.236,Carnatic music,1.0,1.0,0.25,2425,26.456
+5ae1faf15542997f29b3c1e3,bridge,1919,1919,1.0,1.0,0.6666666666666666,4776,29.124,1919,1.0,1.0,0.5,1646,18.284
+5ae4a2e25542996836b02cee,bridge,1860,1860,1.0,1.0,0.5,7233,41.17,1860,1.0,1.0,0.0,2373,22.096
+5ae3dc205542992f92d823a1,bridge,a minor basilica,a minor basilica,1.0,1.0,0.6666666666666666,4167,26.645,status,0.0,0.0,0.6666666666666666,1060,21.015
+5ae361d15542990afbd1e126,bridge,Lipshitz,Linden,0.0,0.0,0.0,5918,36.354,Brown,0.0,0.0,0.5,1932,27.411
+5ac0a18a5542992a796ded41,bridge,romance genre,romance,0.0,0.6666666666666666,0.5,3331,20.162,miniseries,0.0,0.0,0.6666666666666666,1087,12.747
+5ac51a055542994611c8b390,bridge,Mossad,Commanders for Israel's Security,0.0,0.0,0.0,6998,65.877,The Institute,0.0,0.0,0.0,795,11.137
+5a760dcd5542994ccc9186a1,bridge,Retina Display,Apple A6X chip,0.0,0.0,0.0,5061,30.094,Retina Display,1.0,1.0,0.0,1776,18.996
+5a7c6c9d554299683c1c6302,bridge,Nassau County,New York,0.0,0.0,0.0,5193,62.888,"Washburn, Wisconsin",0.0,0.0,0.0,2448,24.281
+5ae707a25542991bbc9761a7,bridge,11,11,1.0,1.0,0.0,5711,628.849,11,1.0,1.0,0.6666666666666666,2689,33.309
+5ab29956554299194fa9342d,bridge,Mandalay Entertainment,Peter Guber,0.0,0.0,0.0,6755,59.303,Warner Bros.,0.0,0.0,0.3333333333333333,3591,57.675
+5ab5ac345542992aa134a37f,bridge,"Frederick I, Elector of Saxony","Frederick I, Elector of Saxony and his brother William II, Margrave of Meissen",0.0,0.5555555555555556,0.3333333333333333,5634,53.995,Denis Sinor,0.0,0.0,0.0,1865,28.395
+5a808f96554299485f598655,bridge,the Slavic women accompanying their husbands in the First Balkan War.,The First Balkan War,0.0,0.5,0.5,6004,45.669,First Balkan War,0.0,0.5,0.0,1382,1706.321
+5a7ea14655429930675135ab,bridge,Oneida Limited,Oneida Limited,1.0,1.0,0.0,6029,37.113,Oneida Limited,1.0,1.0,0.3333333333333333,2541,35.164
+5a803d695542996402f6a494,comparison,Colt Express is a railway-themed,"The main difference between the game Plateau and the game Colt Express is that Plateau is a two-player abstract strategy board game invented by Jim Albea, while Colt Express is a railway-themed family board game designed by Christophe Raimbault, Illustrated by Ian Parovel and Jordi Valbuena, published in 2014 by Ludonaute and distributed by Asmodee.",0.0,0.14814814814814814,0.0,5461,40.439,"The main difference between the game Plateau and the game Colt Express is that Plateau is a two-player abstract strategy board game invented by Jim Albea, while Colt Express is a railway-themed family board game designed by Christophe Raimbault, Illustrated by Ian Parovel and Jordi Valbuena, published in 2014 by Ludonaute and distributed by Asmodee.",0.0,0.14814814814814814,1.0,1149,20.278
+5a8367c1554299334474600e,bridge,Bayern Munich of West Germany,FC Porto,0.0,0.0,0.0,5962,37.733,Mechelen,0.0,0.0,0.0,1868,25.848
+5a80ad19554299485f5986a8,bridge,Tommy Cannon,Tommy Cannon,1.0,1.0,0.0,4967,42.532,Tommy Cannon,1.0,1.0,0.0,2330,28.391
+5a7d93945542990b8f5039b8,bridge,Washington,Washington,1.0,1.0,0.0,6090,42.479,Washington,1.0,1.0,0.0,3562,42.432
+5ac2c22e5542990b17b15485,bridge,"Birmingham, Alabama",Family Life,0.0,0.0,0.5,6007,38.583,USA,0.0,0.0,0.5,1158,19.787
+5ab4da5b55429942dd415f96,comparison,no,No,1.0,1.0,0.0,5324,76.484,yes,0.0,0.0,0.0,2631,26.347
+5ae629215542995703ce8b34,bridge,Adelaide,Adelaide,1.0,1.0,0.5,3755,27.112,Adelaide,1.0,1.0,0.0,1445,21.637
+5ac3d667554299076e296ca5,comparison,Appenzeller Sennenhund,Appenzeller Sennenhund,1.0,1.0,0.0,5334,52.285,Drentse Patrijshond,0.0,0.0,0.0,2626,27.006
+5adbd1d25542994650320bf6,bridge,She currently works as a coach and choreographer,"A coach and choreographer in Bloomfield Hills, Michigan.",0.0,0.42857142857142855,0.0,4735,817.625,ice dancer,0.0,0.0,0.0,1075,25.223
+5abb2a5f5542996cc5e49fca,bridge,The Ansonia Hotel,The Ansonia Hotel,1.0,1.0,0.0,5337,37.402,The Ansonia,0.0,0.6666666666666666,0.0,2018,30.325
+5abd455c55429924427fcf5a,comparison,was a rock band,rock band formed in the early 1980s in California,0.0,0.36363636363636365,0.0,5221,37.519,mutant metallic cover of Prince's 'Kiss',0.0,0.0,0.0,1466,31.384
+5abcf70b55429959677d6b7e,bridge,Diamond Rio,Diamond Rio,1.0,1.0,0.0,4459,27.692,Diamond Rio,1.0,1.0,0.4,2832,52.383
+5ae356045542990afbd1e10d,bridge,"He is from Pago Pago, American Samoa and played college football at Oregon.","Pago Pago, American Samoa",0.0,0.47058823529411764,0.0,4868,36.489,"Pago Pago, American Samoa",0.0,0.47058823529411764,0.0,1098,825.322
+5a86ed6155429960ec39b6d9,bridge,1966,"857,000 copies",0.0,0.0,0.0,9335,857.572,2004,0.0,0.0,0.0,1931,22.159
+5a8cfa2e554299585d9e378b,bridge,professional footballer,"best known for his roles in the Guy Ritchie crime capers 'Lock, Stock and Two Smoking Barrels' and 'Snatch'",0.0,0.0,0.0,3598,23.206,1965,0.0,0.0,0.0,2099,22.916
+5abe67ae5542991f6610616b,bridge,Seacoast Region,Seacoast Region,1.0,1.0,0.0,6522,39.371,Seacoast Region,1.0,1.0,0.33333333333333337,2573,25.686
+5ab66b63554299110f219a0a,comparison,hunting,hunting,1.0,1.0,0.5,4708,28.859,hunting,1.0,1.0,0.6666666666666666,2528,31.785
+5a861c0d5542994775f606f7,bridge,Edward James Olmos,Edward James Olmos,1.0,1.0,0.4,5631,31.854,Edward James Olmos,1.0,1.0,0.4,1557,28.593
+5a81418455429903bc27b95f,bridge,Barbara Bush,Wilhelmina Notbohm,0.0,0.0,0.0,5420,45.726,George Herbert Walker Bush,0.0,0.3333333333333333,0.6666666666666666,1203,20.325
+5a7982435542994bb945701f,bridge,Folkets,Ungdomshuset,0.0,0.0,0.0,5486,50.45,Ungdomshuset,0.0,0.0,0.0,2015,31.487
+5ae72c7d5542991e8301cb91,bridge,Mac OS X 10.3,Mac OS X 10.4,0.0,0.75,0.0,5421,50.477,10.3,0.0,0.4,0.6666666666666666,1094,17.189
+5ab680d15542995eadef0011,comparison,Pleiospilos,Pleiospilos,1.0,1.0,0.5,1964,14.387,Pleiospilos,1.0,1.0,0.28571428571428575,1995,22.972
+5ade99ad554299728e26c75d,bridge,two or three acts,two or three acts,1.0,1.0,0.0,5539,42.332,two or three acts,1.0,1.0,0.5,3529,46.066
+5a8b56d655429949d91db557,bridge,Nick on Sunset,Nickelodeon on Sunset (also called Nick on Sunset),0.0,0.5454545454545454,0.0,4099,36.723,Nick on Sunset theater in Hollywood,0.0,0.6666666666666666,0.0,1954,21.786
+5a7415cf55429979e28828a6,bridge,1940,1959,0.0,0.0,0.0,6860,58.246,1959,0.0,0.0,0.0,2870,31.985

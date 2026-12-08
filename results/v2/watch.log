@@ -1,0 +1,7 @@
+watch start 2026-11-14 00:45:56
+bench procs gone 2026-11-14 03:12:28
+seed0 n=50
+seed1 n=50
+seed2 n=50
+aggregate exit:0 2026-11-14 03:12:28
+watch done 2026-11-14 03:12:28

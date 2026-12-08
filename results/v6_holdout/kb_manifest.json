@@ -1,0 +1,24 @@
+{
+ "datapack_id": "a39906aa-fe4a-43fc-ab27-4d6264313d70",
+ "name": "ctxcon-hotpot-holdout-v6",
+ "n": 30,
+ "bytes": 177905,
+ "state": "completed",
+ "status": {
+  "index_name": "datapacks.knowledge_bases",
+  "source_uri": "s3://meko-kb-uploads-launch-1/99ad64e1-6814-4c91-9ccb-8e703262bcc7/a39906aa-fe4a-43fc-ab27-4d6264313d70/",
+  "document_name": "99ad64e1-6814-4c91-9ccb-8e703262bcc7/a39906aa-fe4a-43fc-ab27-4d6264313d70/14a4ea4860660e28c893c92f472a7d421a22a7f718d9b6e5fd6bbf941f58ff4b/hotpot_holdout_v6.md",
+  "document_status": "COMPLETED",
+  "chunks_processed": 294,
+  "document": {
+   "chunks_processed": 294,
+   "uploaded_at": "2026-11-28T18:23:05Z",
+   "size_bytes": 177905,
+   "status": "COMPLETED"
+  },
+  "document_key": "99ad64e1-6814-4c91-9ccb-8e703262bcc7/a39906aa-fe4a-43fc-ab27-4d6264313d70/14a4ea4860660e28c893c92f472a7d421a22a7f718d9b6e5fd6bbf941f58ff4b/hotpot_holdout_v6.md",
+  "filename": "hotpot_holdout_v6.md",
+  "state": "completed",
+  "message": "The file is indexed and searchable."
+ }
+}

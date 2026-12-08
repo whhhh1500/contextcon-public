@@ -1,0 +1,274 @@
+{
+  "arm_a_fixed": {
+    "em": 0.52,
+    "f1": 0.6209533712474888,
+    "sp_em": 0.0,
+    "sp_f1": 0.17066666666666666,
+    "total_tokens_mean": 5306.66
+  },
+  "arm_a_runs": [
+    {
+      "n": 50,
+      "em": 0.52,
+      "f1": 0.6209533712474888,
+      "sp_em": 0.0,
+      "sp_f1": 0.17066666666666666,
+      "total_tokens_mean": 5306.66,
+      "input_tokens_mean": 5077.9,
+      "output_tokens_mean": 228.76,
+      "wall_s_mean": 68.24446167945862,
+      "meko_error_rows": 0,
+      "fallback_rate": 0.0
+    },
+    {
+      "n": 50,
+      "em": 0.52,
+      "f1": 0.6209533712474888,
+      "sp_em": 0.0,
+      "sp_f1": 0.17066666666666666,
+      "total_tokens_mean": 5306.66,
+      "input_tokens_mean": 5077.9,
+      "output_tokens_mean": 228.76,
+      "wall_s_mean": 128.32885386943818,
+      "meko_error_rows": 0,
+      "fallback_rate": 0.0
+    },
+    {
+      "n": 50,
+      "em": 0.52,
+      "f1": 0.6209533712474888,
+      "sp_em": 0.0,
+      "sp_f1": 0.17066666666666666,
+      "total_tokens_mean": 5306.66,
+      "input_tokens_mean": 5077.9,
+      "output_tokens_mean": 228.76,
+      "wall_s_mean": 76.61387692928314,
+      "meko_error_rows": 0,
+      "fallback_rate": 0.0
+    }
+  ],
+  "arm_a_ci95": {
+    "em": {
+      "n": 3,
+      "mean": 0.52,
+      "sd": 0.0,
+      "low": 0.52,
+      "high": 0.52,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "f1": {
+      "n": 3,
+      "mean": 0.6209533712474888,
+      "sd": 0.0,
+      "low": 0.6209533712474888,
+      "high": 0.6209533712474888,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "sp_em": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "sp_f1": {
+      "n": 3,
+      "mean": 0.17066666666666666,
+      "sd": 0.0,
+      "low": 0.17066666666666666,
+      "high": 0.17066666666666666,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "total_tokens_mean": {
+      "n": 3,
+      "mean": 5306.66,
+      "sd": 0.0,
+      "low": 5306.66,
+      "high": 5306.66,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    }
+  },
+  "note": "Arm A and Arm B both re-run with llm seeds 0/1/2; deltas are paired per seed. Same 50 questions. 95% CI is Student-t with df=2.",
+  "runs": [
+    {
+      "n": 50,
+      "em": 0.52,
+      "f1": 0.6092581453634085,
+      "sp_em": 0.0,
+      "sp_f1": 0.292,
+      "total_tokens_mean": 2702.44,
+      "input_tokens_mean": 2452.1,
+      "output_tokens_mean": 250.34,
+      "wall_s_mean": 56.62135360717773,
+      "meko_error_rows": 0,
+      "fallback_rate": 0.42,
+      "dir": "results/v4/seed0",
+      "token_reduction": 0.4907455913889339,
+      "f1_delta": -0.01169522588408034,
+      "em_delta": 0.0,
+      "sp_f1_delta": 0.12133333333333332
+    },
+    {
+      "n": 50,
+      "em": 0.52,
+      "f1": 0.6092581453634085,
+      "sp_em": 0.0,
+      "sp_f1": 0.292,
+      "total_tokens_mean": 2702.86,
+      "input_tokens_mean": 2452.24,
+      "output_tokens_mean": 250.62,
+      "wall_s_mean": 30.014189314842223,
+      "meko_error_rows": 0,
+      "fallback_rate": 0.42,
+      "dir": "results/v4/seed1",
+      "token_reduction": 0.49066644556086125,
+      "f1_delta": -0.01169522588408034,
+      "em_delta": 0.0,
+      "sp_f1_delta": 0.12133333333333332
+    },
+    {
+      "n": 50,
+      "em": 0.52,
+      "f1": 0.6092581453634085,
+      "sp_em": 0.0,
+      "sp_f1": 0.292,
+      "total_tokens_mean": 2702.84,
+      "input_tokens_mean": 2452.32,
+      "output_tokens_mean": 250.52,
+      "wall_s_mean": 74.06318895339966,
+      "meko_error_rows": 1,
+      "fallback_rate": 0.42,
+      "dir": "results/v4/seed2",
+      "token_reduction": 0.49067021440981706,
+      "f1_delta": -0.01169522588408034,
+      "em_delta": 0.0,
+      "sp_f1_delta": 0.12133333333333332
+    }
+  ],
+  "ci95": {
+    "em": {
+      "n": 3,
+      "mean": 0.52,
+      "sd": 0.0,
+      "low": 0.52,
+      "high": 0.52,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "f1": {
+      "n": 3,
+      "mean": 0.6092581453634085,
+      "sd": 0.0,
+      "low": 0.6092581453634085,
+      "high": 0.6092581453634085,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "sp_em": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "sp_f1": {
+      "n": 3,
+      "mean": 0.292,
+      "sd": 0.0,
+      "low": 0.292,
+      "high": 0.292,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "total_tokens_mean": {
+      "n": 3,
+      "mean": 2702.7133333333336,
+      "sd": 0.2369247419189383,
+      "low": 2702.124779647064,
+      "high": 2703.3018870196033,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "input_tokens_mean": {
+      "n": 3,
+      "mean": 2452.22,
+      "sd": 0.11135528725670335,
+      "low": 2451.9433781315124,
+      "high": 2452.496621868487,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "output_tokens_mean": {
+      "n": 3,
+      "mean": 250.49333333333334,
+      "sd": 0.1418919776919529,
+      "low": 250.14085412054067,
+      "high": 250.845812546126,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "wall_s_mean": {
+      "n": 3,
+      "mean": 53.56624395847321,
+      "sd": 22.18285066247379,
+      "low": -1.5390119283761052,
+      "high": 108.67149984532253,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "token_reduction": {
+      "n": 3,
+      "mean": 0.4906940837865374,
+      "sd": 4.4646678309708436e-05,
+      "low": 0.49058317528923967,
+      "high": 0.4908049922838351,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "f1_delta": {
+      "n": 3,
+      "mean": -0.01169522588408034,
+      "sd": 0.0,
+      "low": -0.01169522588408034,
+      "high": -0.01169522588408034,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "em_delta": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "sp_f1_delta": {
+      "n": 3,
+      "mean": 0.12133333333333332,
+      "sd": 0.0,
+      "low": 0.12133333333333332,
+      "high": 0.12133333333333332,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    },
+    "fallback_rate": {
+      "n": 3,
+      "mean": 0.42,
+      "sd": 0.0,
+      "low": 0.42,
+      "high": 0.42,
+      "t_crit": 4.302652729911275,
+      "method": "Student-t 95% df=n-1"
+    }
+  },
+  "cost_usd": 0
+}

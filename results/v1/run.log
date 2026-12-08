@@ -1,0 +1,130 @@
+Loaded 50 examples, running n=50 seed=0
+Loading local GGUF ...
+Model ready in 1.3s
+Arm A: 0 done, 50 to run
+A 1/50 5a7633ff5542994ccc918712 em=1.0 f1=1.00 tok=4385 37.3s
+A 2/50 5ade66e1554299728e26c713 em=1.0 f1=1.00 tok=9194 69.4s
+A 3/50 5a7a4f335542990198eaf11e em=0.0 f1=0.00 tok=6349 46.8s
+A 4/50 5a74760b55429974ef308c03 em=0.0 f1=0.00 tok=4454 36.7s
+A 5/50 5ab865235542992aa3b8c8db em=0.0 f1=0.29 tok=3971 36.2s
+A 6/50 5a735e9155429901807db00d em=1.0 f1=1.00 tok=5923 49.0s
+A 7/50 5a8fab8c5542995b4424208a em=1.0 f1=1.00 tok=4721 29.4s
+A 8/50 5a8f0986554299458435d535 em=0.0 f1=0.33 tok=6674 68.4s
+A 9/50 5ae3f1bb5542995ad6573cbe em=1.0 f1=1.00 tok=4529 39.9s
+A 10/50 5ae1e11c554299234fd04335 em=1.0 f1=1.00 tok=2806 40.4s
+A 11/50 5ac2509755429951e9e68543 em=1.0 f1=1.00 tok=3685 22.2s
+A 12/50 5ab576dc5542997d4ad1f13d em=1.0 f1=1.00 tok=4939 30.2s
+A 13/50 5ae1faf15542997f29b3c1e3 em=1.0 f1=1.00 tok=4772 28.8s
+A 14/50 5ae4a2e25542996836b02cee em=1.0 f1=1.00 tok=7229 47.0s
+A 15/50 5ae3dc205542992f92d823a1 em=1.0 f1=1.00 tok=4163 32.0s
+A 16/50 5ae361d15542990afbd1e126 em=0.0 f1=0.00 tok=5777 55.4s
+A 17/50 5ac0a18a5542992a796ded41 em=0.0 f1=0.67 tok=3327 22.9s
+A 18/50 5ac51a055542994611c8b390 em=0.0 f1=0.00 tok=6994 49.2s
+A 19/50 5a760dcd5542994ccc9186a1 em=0.0 f1=0.00 tok=5057 29.4s
+A 20/50 5a7c6c9d554299683c1c6302 em=0.0 f1=0.00 tok=4304 25.7s
+A 21/50 5ae707a25542991bbc9761a7 em=1.0 f1=1.00 tok=5699 35.5s
+A 22/50 5ab29956554299194fa9342d em=0.0 f1=0.00 tok=6196 62.3s
+A 23/50 5ab5ac345542992aa134a37f em=0.0 f1=0.56 tok=5766 50.7s
+A 24/50 5a808f96554299485f598655 em=0.0 f1=0.50 tok=5978 36.3s
+A 25/50 5a7ea14655429930675135ab em=1.0 f1=1.00 tok=6900 60.8s
+A 26/50 5a803d695542996402f6a494 em=0.0 f1=0.25 tok=5457 59.2s
+A 27/50 5a8367c1554299334474600e em=0.0 f1=0.00 tok=5948 50.1s
+A 28/50 5a80ad19554299485f5986a8 em=1.0 f1=1.00 tok=4906 56.9s
+A 29/50 5a7d93945542990b8f5039b8 em=0.0 f1=0.00 tok=6071 60.9s
+A 30/50 5ac2c22e5542990b17b15485 em=0.0 f1=0.00 tok=5971 44.4s
+A 31/50 5ab4da5b55429942dd415f96 em=0.0 f1=0.00 tok=5318 57.4s
+A 32/50 5ae629215542995703ce8b34 em=1.0 f1=1.00 tok=3759 22.4s
+A 33/50 5ac3d667554299076e296ca5 em=1.0 f1=1.00 tok=5980 60.1s
+A 34/50 5adbd1d25542994650320bf6 em=0.0 f1=0.43 tok=4731 31.1s
+A 35/50 5abb2a5f5542996cc5e49fca em=1.0 f1=1.00 tok=5333 41.5s
+A 36/50 5abd455c55429924427fcf5a em=0.0 f1=0.40 tok=5148 63.5s
+A 37/50 5abcf70b55429959677d6b7e em=0.0 f1=0.00 tok=4455 40.5s
+A 38/50 5ae356045542990afbd1e10d em=0.0 f1=0.00 tok=4467 34.8s
+A 39/50 5a86ed6155429960ec39b6d9 em=0.0 f1=0.00 tok=9234 73.0s
+A 40/50 5a8cfa2e554299585d9e378b em=0.0 f1=0.00 tok=3543 28.5s
+A 41/50 5abe67ae5542991f6610616b em=1.0 f1=1.00 tok=6518 48.9s
+A 42/50 5ab66b63554299110f219a0a em=1.0 f1=1.00 tok=4704 34.5s
+A 43/50 5a861c0d5542994775f606f7 em=1.0 f1=1.00 tok=5627 46.4s
+A 44/50 5a81418455429903bc27b95f em=0.0 f1=0.00 tok=5426 81.9s
+A 45/50 5a7982435542994bb945701f em=0.0 f1=0.00 tok=5486 56.2s
+A 46/50 5ae72c7d5542991e8301cb91 em=0.0 f1=0.75 tok=5127 47.8s
+A 47/50 5ab680d15542995eadef0011 em=1.0 f1=1.00 tok=1970 22.5s
+A 48/50 5ade99ad554299728e26c75d em=0.0 f1=0.00 tok=5456 65.4s
+A 49/50 5a8b56d655429949d91db557 em=0.0 f1=0.67 tok=4058 50.3s
+A 50/50 5a7415cf55429979e28828a6 em=0.0 f1=0.00 tok=6462 75.5s
+Connecting Meko ...
+MCP initialized, protocol= 2025-03-26
+datapack_id 6b6206a1-8c6e-4283-967d-d715668c5fd4
+Arm B: 0 done, 50 to run
+B 1/50 5a7633ff5542994ccc918712 em=1.0 f1=1.00 tok=1864 56.7s meko_err=0
+B 2/50 5ade66e1554299728e26c713 em=1.0 f1=1.00 tok=5248 83.3s meko_err=0
+B 3/50 5a7a4f335542990198eaf11e em=1.0 f1=1.00 tok=1894 49.2s meko_err=0
+B 4/50 5a74760b55429974ef308c03 em=0.0 f1=0.67 tok=2629 56.8s meko_err=0
+B 5/50 5ab865235542992aa3b8c8db em=0.0 f1=0.29 tok=2173 37.6s meko_err=0
+B 6/50 5a735e9155429901807db00d em=1.0 f1=1.00 tok=3298 32.9s meko_err=0
+B 7/50 5a8fab8c5542995b4424208a em=0.0 f1=0.00 tok=3316 41.2s meko_err=0
+B 8/50 5a8f0986554299458435d535 em=1.0 f1=1.00 tok=2002 29.3s meko_err=0
+B 9/50 5ae3f1bb5542995ad6573cbe em=1.0 f1=1.00 tok=2676 55.4s meko_err=0
+B 10/50 5ae1e11c554299234fd04335 em=0.0 f1=0.20 tok=3420 68.4s meko_err=0
+B 11/50 5ac2509755429951e9e68543 em=1.0 f1=1.00 tok=5562 53.1s meko_err=0
+B 12/50 5ab576dc5542997d4ad1f13d em=1.0 f1=1.00 tok=4321 55.1s meko_err=0
+B 13/50 5ae1faf15542997f29b3c1e3 em=0.0 f1=0.00 tok=2236 42.0s meko_err=0
+B 14/50 5ae4a2e25542996836b02cee em=1.0 f1=1.00 tok=2111 38.5s meko_err=0
+B 15/50 5ae3dc205542992f92d823a1 em=0.0 f1=0.00 tok=1430 24.7s meko_err=0
+B 16/50 5ae361d15542990afbd1e126 em=0.0 f1=0.00 tok=3221 36.7s meko_err=0
+B 17/50 5ac0a18a5542992a796ded41 em=0.0 f1=0.00 tok=1881 22.7s meko_err=0
+B 18/50 5ac51a055542994611c8b390 em=0.0 f1=0.00 tok=2367 26.3s meko_err=3
+B 19/50 5a760dcd5542994ccc9186a1 em=1.0 f1=1.00 tok=2008 26.2s meko_err=0
+B 20/50 5a7c6c9d554299683c1c6302 em=0.0 f1=0.00 tok=4173 89.3s meko_err=0
+B 21/50 5ae707a25542991bbc9761a7 em=0.0 f1=0.00 tok=3229 35.2s meko_err=0
+B 22/50 5ab29956554299194fa9342d em=0.0 f1=0.00 tok=3517 36.2s meko_err=0
+B 23/50 5ab5ac345542992aa134a37f em=0.0 f1=0.00 tok=2203 27.0s meko_err=0
+B 24/50 5a808f96554299485f598655 em=0.0 f1=0.50 tok=1804 23.5s meko_err=0
+B 25/50 5a7ea14655429930675135ab em=0.0 f1=0.50 tok=2247 26.8s meko_err=0
+B 26/50 5a803d695542996402f6a494 em=0.0 f1=0.21 tok=1307 21.8s meko_err=0
+B 27/50 5a8367c1554299334474600e em=0.0 f1=0.57 tok=3934 44.9s meko_err=0
+B 28/50 5a80ad19554299485f5986a8 em=1.0 f1=1.00 tok=3148 36.3s meko_err=0
+B 29/50 5a7d93945542990b8f5039b8 em=1.0 f1=1.00 tok=3649 36.5s meko_err=0
+B 30/50 5ac2c22e5542990b17b15485 em=0.0 f1=0.00 tok=1848 23.7s meko_err=0
+B 31/50 5ab4da5b55429942dd415f96 em=1.0 f1=1.00 tok=4079 47.8s meko_err=0
+B 32/50 5ae629215542995703ce8b34 em=1.0 f1=1.00 tok=1845 19.6s meko_err=0
+B 33/50 5ac3d667554299076e296ca5 em=1.0 f1=1.00 tok=3623 40.0s meko_err=0
+B 34/50 5adbd1d25542994650320bf6 em=0.0 f1=0.00 tok=1819 18.7s meko_err=0
+B 35/50 5abb2a5f5542996cc5e49fca em=0.0 f1=0.00 tok=2803 25.2s meko_err=0
+B 36/50 5abd455c55429924427fcf5a em=0.0 f1=0.11 tok=2010 29.7s meko_err=0
+B 37/50 5abcf70b55429959677d6b7e em=1.0 f1=1.00 tok=3024 31.9s meko_err=0
+B 38/50 5ae356045542990afbd1e10d em=0.0 f1=0.27 tok=2691 24.8s meko_err=0
+B 39/50 5a86ed6155429960ec39b6d9 em=0.0 f1=0.00 tok=3507 29.8s meko_err=0
+B 40/50 5a8cfa2e554299585d9e378b em=0.0 f1=0.00 tok=4740 57.9s meko_err=0
+B 41/50 5abe67ae5542991f6610616b em=1.0 f1=1.00 tok=2956 27.5s meko_err=0
+B 42/50 5ab66b63554299110f219a0a em=1.0 f1=1.00 tok=4126 56.5s meko_err=0
+B 43/50 5a861c0d5542994775f606f7 em=0.0 f1=0.00 tok=2750 29.6s meko_err=0
+B 44/50 5a81418455429903bc27b95f em=1.0 f1=1.00 tok=1800 25.2s meko_err=0
+B 45/50 5a7982435542994bb945701f em=0.0 f1=0.67 tok=2738 33.3s meko_err=0
+B 46/50 5ae72c7d5542991e8301cb91 em=0.0 f1=0.40 tok=1588 19.8s meko_err=0
+B 47/50 5ab680d15542995eadef0011 em=1.0 f1=1.00 tok=3484 47.4s meko_err=0
+B 48/50 5ade99ad554299728e26c75d em=0.0 f1=0.00 tok=3765 51.3s meko_err=0
+B 49/50 5a8b56d655429949d91db557 em=0.0 f1=0.33 tok=2886 28.7s meko_err=0
+B 50/50 5a7415cf55429979e28828a6 em=0.0 f1=0.00 tok=4029 60.2s meko_err=0
+# ContextCon HotpotQA A/B 小规模基准结果
+
+- 数据集：HotpotQA distractor dev，固定 seed=0 抽 50 题（HF `hotpotqa/hotpot_qa` validation parquet）。
+- 模型：本地 CPU `Qwen2.5-1.5B-Instruct-Q4_K_M`，temperature=0。未调用任何付费 LLM API。
+- Arm A：planner / researcher / answerer 每步都能看到全部 10 段 context 和上游全文。
+- Arm B：同一批段落上传到 Meko KB；智能体只看到 knowledgebase_search / memory_search 的 top-k。
+
+| 指标 | Arm A（无 Meko） | Arm B（有 Meko） | 相对变化 |
+|---|---:|---:|---:|
+| EM | 42.0% | 40.0% | -2.0 pp |
+| F1 | 51.7% | 49.4% | -2.2 pp |
+| Supporting-fact EM | 0.0% | 0.0% | +0.0 pp |
+| Supporting-fact F1 | 10.1% | 2.0% | -8.1 pp |
+| 题均 input tokens | 5071.8 | 2570.5 | -49.3% |
+| 题均 output tokens | 227.1 | 329.1 | +44.9% |
+| 题均 total tokens | 5298.9 | 2899.6 | -45.3% |
+| 题均墙钟（秒） | 45.9 | 38.8 | -15.4% |
+
+A 合计 tokens 264947，B 合计 144979。
+B 的检索返回未计入 LLM tokens（按 BUILD_BRIEF，检索字符应另行报告）。
+
+Wrote results/summary.json results/comparison.csv results/comparison.md
